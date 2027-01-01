@@ -14,8 +14,8 @@ env_path = Path(__file__).resolve().parent / ".env"
 load_dotenv(dotenv_path=env_path)
 
 app = FastAPI(
-    title="DSA AOA AI Tutor",
-    description="AI-powered tutor for DSA and AOA concepts",
+    title="ExplainIQ",
+    description="ExplainIQ, an AI-powered student understanding evaluator.",
     version="1.0.0"
 )
 
