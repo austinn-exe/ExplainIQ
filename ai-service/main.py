@@ -21,7 +21,7 @@ app = FastAPI(
 
 @app.get("/")
 def messsage():
-    return {"message":"Welcome to DSA - AOA TUTOR"}
+    return {"message":"Welcome to ExplainIQ"}
 
 
 # Allow requests from our React frontend
